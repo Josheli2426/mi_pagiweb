@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UFT-8" content=width=device-width, initial:>
+        <title>Document</title>
+    </head>
+    <body>
+        <!--Encabezado de pagina-->
+        <header>
+            <h1> Pagina web de ejemplo(solo HTML)</h1>
+            <p>Naro naanti itomi Tosorintsi!</p>
+            <!--Menu de opciones-->
+            <nav>
+                <p>
+                    <a href="#imagenes">imagenes</a> |
+                    <a href="#Enlace">Enlace</a> |
+                    <a href="#table">Table</a> |
+                    <a href="#inframe">inframe</a> |
+                    <a href="#formulario">formulrio</a>
+        </header>
+        <!--Contenedor principal-->
+        <main>
+            <section id="imagenes">
+                <h2>Pinetsero yobetsikanë Tosorintsi</h2>
+                <figure>
+                    <img src="https://media.imagenesbiblicasgratis.org/stories/FB_LS_Creation_Days/overview-thumbnails/02_FB_LS_Creation_Days_Thumbnail.jpg?1638800301" width="500">
+                <figcaption>Ora inibare Tosorintsi</figcaption>
+                </figure>
+                <figure>
+                <img src="https://media.imagenesbiblicasgratis.org/stories/FB_LS_Creation_Days/overview-thumbnails/03_FB_LS_Creation_Days_Thumbnail.jpg?1638800301" width="500">
+                <figcaption>Ora anchatosi</figcaption>
+                </figure>
+            </section>
+
+            <!--Seccion para los enlaces-->
+            <section id="enlaces">
+                <h2>Enlaces</h2>
+                <h4>Enlaces Externos</h4>
+
+                <ul>
+                    <li><a href="https://imagenesbiblicasgratis.org/" target="_blank">Osiakagantagantsipage</a></li>
+
+                    <li><a href="https://peru.sil.org/es/resources/archives/56767" target="_blank">The SIL</a></li>
+                </ul>
+
+                <h4>Enlace interno(Ancla)</h4>
+                <p>Ir al bloque de <a href="#tabla">Tabla</a></p>
+                <h4>Enlace de correos y telefonos</h4>
+
+                <ul>
+                    <li><a href="#">Enviar correo</a></li>
+                    <li><a href="#">Llamar por telefono</a></li>
+                </ul>
+                <hr>
+            </section>
+            <section>
+                <h2>Listas</h2>
+                <h3>Listas ordenadas</h3>
+                    <ol>
+                        <li>Definir objetivo</li>
+                        <li>Organizar contenido</li>
+                        <li>Construir estructura</li>
+                    </ol>
+                <!--Lista con definiciones-->
+                <dl>
+                    <!--Representa el termino o palabra a definir-->
+                    <dt>HTML</dt>
+                    
+                    <dd>Iroonti irogotane piragocha</dd>
+                    <dt>INFRAME</dt>
+                    <dd>A Definir</dd>
+                </dl>
+                <hr>
+            </section>
+
+            <section id="tabla">
+                <h2>Tabla</h2>
+                <h5>Ejemplo de tabla con encabezados</h5>
+                <table border="1">
+                    <thead>
+                        <tr bgcolor="sky blue">
+                            <th>SEMANA</th>
+                            <th>ACTIVIDAD</th>
+                            <th>RESPONSABLE</th>
+                            <th>ESTADO</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td bgcolor="yellow">1</td>
+                            <td>Levantamiento de requerimiento</td>
+                            <td>Equipo</td>
+                            <td>En proceso</td>
+                        </tr>
+                        <tr>
+                            <td bgcolor="yellow">2</td>
+                            <td>Diseño de la estructura</td>
+                            <td>Equipo</td>
+                            <td>En proceso</td>
+                        </tr>
+                        <tr>
+                            <td bgcolor="yellow">3</td>
+                            <td></td>
+                            <td></td>
+                        </tr>
+                        <tr>
+                            <td>Nota: Tabla unicamente con HTML (sin CSS)</td>
+                        </tr>
+                    </tbody>
+                </table>
+                <hr>
+            </section>
+            <!--Creamos la seccion correspondiente a inframe-->
+            <section id="inframe">
+                <h2>INFRAME</h2>
+                <p>Ejemplo incrustando una pagina</p>
+                <iframe
+                src="https://www.wikipedia.org/" 
+                width="800"
+                height="450"
+                frameborder="1">
+            </iframe>
+            <p>Si tu navegador bloquea el contenido, prueba con otro sitio permitido por servidor.</p>
+            <hr>
+            </section>
+            <section>
+                <h2>Audio y video - relativo a lostherians</h2>
+                <p>persona que se identifica de forma interna e involuntaria con un animal no humano</p>
+                <h3>Audio recomendado</h3>
+                <audio controls> 
+                    <source src="https://lh3.googleusercontent.com/notebooklm/ANHLwAzbbtBQKOdQ3SctqPc71kyyXBcbP1KA9jt6hYihxKI5N050OruMOrs_4AIyPJcQIzhpl_5UurW1MMw87mPLCDJKJWX45cGva-VoNLzTNvKMyOsDoUZX3Oloa29BGOfXcJYblfvEOEOfjpwLT_gIeWazpehtvA=m22?authuser=0">
+                    <source src="https://lh3.googleusercontent.com/notebooklm/ANHLwAzbbtBQKOdQ3SctqPc71kyyXBcbP1KA9jt6hYihxKI5N050OruMOrs_4AIyPJcQIzhpl_5UurW1MMw87mPLCDJKJWX45cGva-VoNLzTNvKMyOsDoUZX3Oloa29BGOfXcJYblfvEOEOfjpwLT_gIeWazpehtvA=m22?authuser=0">
+                    Tu navegador no soport audio HTMLS
+                </audio>
+                <h3>Video recomendado</h3>
+                <video controls width="600">
+                    <source src="https://lh3.googleusercontent.com/notebooklm/ANHLwAzbbtBQKOdQ3SctqPc71kyyXBcbP1KA9jt6hYihxKI5N050OruMOrs_4AIyPJcQIzhpl_5UurW1MMw87mPLCDJKJWX45cGva-VoNLzTNvKMyOsDoUZX3Oloa29BGOfXcJYblfvEOEOfjpwLT_gIeWazpehtvA=m22?authuser=0" type="">
+                    Tu navegador no soport video HTMLS
+                </video>
+                <hr>
+            </section>
+            <section>
+                <h2>Audio y video local - Tema:Los Therians</h2>
+                <p>El primer therian fue Nabocodonosor.</p>
+                <audio controls>
+                    <source src="" type="">
+                    Tu navegador esta desactualizado no soporta audio HTML5
+                </audio>
+                <h3>Breve guia de la tendencia Therian</h3>
+                <video controls width="" type="">Tu navegador no soporta el formato de video.</video>
+                <hr>
+            </section>
+            <section>
+                <h2>Formulario de inscripcion</h2>
+                <h3>Registro al curso</h3>
+                <form action="">
+                    <p>
+                        <label for="">Nombre</label>
+                        <input type="text" placeholder="Johe Mahuanca" required>
+                    </p>
+                    <p>
+                        <label for="">Correo electronico</label>
+                        <input type="email" placeholder="IV78804055@idat.pe" required>
+                    </p>
+                    <p>
+                        <label for="">Cursos promocionales</label>
+                        <select name="" id="">
+                            <option value="">Java</option>
+                            <option value="">Python</option>
+                            <option value="">SQL Server</option>
+                            <option value="">React</option>
+                        </select>
+                    </p>
+                </form>
+            </section>
+        </main>
+    </body>
+</html>
